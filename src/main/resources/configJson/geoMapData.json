@@ -1,0 +1,64 @@
+{
+  "geoMapData": [
+    {
+      "geoMapId": 1,
+      "geoMapName": "INDIA_ONLY",
+      "userName": "admin@mail.com",
+      "defaultFlag": 0,
+      "description": "INDIA_ONLY",
+      "geoMapData": [
+        {
+          "id": 1,
+          "edge": "YES",
+          "mapType": "1",
+          "markerType": "CIRCLE"
+        }
+      ]
+    },
+    {
+      "geoMapId": 2,
+      "geoMapName": "INDIA_WITH_SURROUNDING",
+      "userName": "admin@mail.com",
+      "defaultFlag": 1,
+      "description": "INDIA_WITH_SURROUNDING",
+      "geoMapData": [
+        {
+          "id": 1,
+          "edge": "YES",
+          "mapType": "2",
+          "markerType": "DEFAULT"
+        }
+      ]
+    },
+    {
+      "geoMapId": 3,
+      "geoMapName": "TAMIL_NADU_STATE",
+      "userName": "admin@mail.com",
+      "defaultFlag": 0,
+      "description": "TAMIL_NADU_STATE",
+      "geoMapData": [
+        {
+          "id": 1,
+          "edge": "YES",
+          "mapType": "3",
+          "markerType": "DEFAULT"
+        }
+      ]
+    },
+    {
+      "geoMapId": 4,
+      "geoMapName": "DELHI_NCR",
+      "userName": "admin@mail.com",
+      "defaultFlag": 0,
+      "description": "DELHI_NCR",
+      "geoMapData": [
+        {
+          "id": 1,
+          "edge": "YES",
+          "mapType": "4",
+          "markerType": "DEFAULT"
+        }
+      ]
+    }
+  ]
+}

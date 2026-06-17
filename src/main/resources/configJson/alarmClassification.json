@@ -1,0 +1,325 @@
+{
+  "alarmClassifications":  [
+    {
+      "alarmId": 1,
+      "description": "Device is not reachable",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 3,
+      "audio": 1
+    },
+    {
+      "alarmId": 2,
+      "description": "nms Client is not running",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 3,
+      "correctiveAction": "ASCis down",
+      "description": "Process is down",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 4,
+      "audio": 0
+    },
+    {
+      "alarmId": 4,
+      "description": "Threshold limit configuration",
+      "infoEventFlg": 1,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 5,
+      "description": "Process version change detection",
+      "infoEventFlg": 1,
+      "notification": 1,
+      "severity": 3,
+      "audio": 0
+    },
+    {
+      "alarmId": 6,
+      "description": "SNMP service is down",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 2,
+      "audio": 0
+    },
+    {
+      "alarmId": 7,
+      "description": "NE identity message",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 3,
+      "audio": 0
+    },
+    {
+      "alarmId": 8,
+      "description": "Service is down",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 9,
+      "description": "CPU threshold breach",
+      "infoEventFlg": 0,
+      "notification": 0,
+      "severity": 2,
+      "audio": 0
+    },
+    {
+      "alarmId": 10,
+      "description": "RAM threshold breach",
+      "infoEventFlg": 0,
+      "notification": 0,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 11,
+      "description": "HDD threshold breach",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 12,
+      "description": "Add process configuration",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 13,
+      "description": "Delete process configuration",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 3,
+      "audio": 0
+    },
+    {
+      "alarmId": 14,
+      "description": "Add Agency",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 15,
+      "description": "Delete Agency",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 16,
+      "description": "Add Network Element",
+      "infoEventFlg": 0,
+      "notification": 0,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 17,
+      "description": "Delete Network Element",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 18,
+      "description": "Poll param configuration",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 19,
+      "description": "Critical NE configuration",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 20,
+      "description": "Update NE details",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 2,
+      "audio": 0
+    },
+    {
+      "alarmId": 21,
+      "description": "Node takeover flag",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 2,
+      "audio": 0
+    },
+    {
+      "alarmId": 22,
+      "description": "Client acknowledgement for threshold limit configuration",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 3,
+      "audio": 0
+    },
+    {
+      "alarmId": 23,
+      "description": "Trap parameter setting configuration",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 3,
+      "audio": 0
+    },
+    {
+      "alarmId": 24,
+      "description": "SNMP profile configuration",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 3,
+      "audio": 0
+    },
+    {
+      "alarmId": 25,
+      "description": "NE threshold configuration",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 3,
+      "audio": 0
+    },
+    {
+      "alarmId": 26,
+      "description": "NE SNMP configuration",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 3,
+      "audio": 0
+    },
+    {
+      "alarmId": 27,
+      "description": "Database Error",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 28,
+      "description": "Critical Application State change",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 40,
+      "description": "Diagnostic report received from VHF Radio",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 51,
+      "description": "Device trap",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 2,
+      "audio": 0
+    },
+    {
+      "alarmId": 52,
+      "description": "UPS backup critically low",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 53,
+      "description": "Multiple nms IP address present in Database",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 54,
+      "description": "Link Up",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 55,
+      "description": "Link Down",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 56,
+      "description": "Application Up",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 3,
+      "audio": 0
+    },
+    {
+      "alarmId": 57,
+      "description": "Application Down",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 4,
+      "audio": 0
+    },
+    {
+      "alarmId": 58,
+      "description": "Hardware Faults",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    },
+    {
+      "alarmId": 59,
+      "description": "Minor",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 3,
+      "audio": 0
+    },
+    {
+      "alarmId": 60,
+      "description": "Major",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 2,
+      "audio": 0
+    },
+    {
+      "alarmId": 61,
+      "description": "Critical",
+      "infoEventFlg": 0,
+      "notification": 1,
+      "severity": 1,
+      "audio": 0
+    }
+  ]
+}

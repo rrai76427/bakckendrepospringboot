@@ -1,0 +1,28 @@
+{
+  "nodeHierarchy": [
+    {
+      "nodeId": 1001,
+      "dbIp": "10.229.40.19",
+      "lat": "0.0",
+      "latDir": "N",
+      "linkStatus": 2,
+      "locCode": "PMSS",
+      "location": "MSS1",
+      "longDir": "E",
+      "longitude": "0.0",
+      "nmsIp": "10.229.40.19",
+      "noOfChild": 0,
+      "nodeLevel": 1,
+      "nodeName": "CRL_DELHI",
+      "nodeState": 3,
+      "nodeStatus": 1,
+      "reserve1": 3,
+      "reserve2": 10,
+      "updatedBy": "admin@mail.com",
+      "xpos": "0.0",
+      "ypos": "0.0",
+      "criticalNode": 1,
+      "geomapType": 1
+    }
+  ]
+}

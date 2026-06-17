@@ -1,0 +1,12 @@
+{
+  "system": [
+    {
+      "id": 1,
+      "description": "CCTV"
+    },
+    {
+      "id": 2,
+      "description": "RADIO"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "geoMapType":[
+    {
+      "id": 1,
+      "name": "INDIA_ONLY"
+    },
+    {
+      "id": 2,
+      "name": "INDIA_WITH_SURROUNDING"
+    },
+    {
+      "id": 3,
+      "name": "TAMIL_NADU_STATE"
+    },
+    {
+      "id": 4,
+      "name": "DELHI_NCR"
+    }
+  ]
+}

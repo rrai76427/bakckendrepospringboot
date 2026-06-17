@@ -1,0 +1,32 @@
+{
+  "processState": [
+    {
+      "id": -1,
+      "color": "#808080",
+      "description": "UNKNOWN",
+      "background_color": "#808080",
+      "background_color_dark": "#808080"
+    },
+    {
+      "id": 0,
+      "color": "gray",
+      "description": "UNKNOWN",
+      "background_color": "gray",
+      "background_color_dark": "gray"
+    },
+    {
+      "id": 1,
+      "color": "green",
+      "description": "ACTIVE",
+      "background_color": "green",
+      "background_color_dark": "green"
+    },
+    {
+      "id": 2,
+      "color": "orange",
+      "description": "PASSIVE",
+      "background_color": "orange",
+      "background_color_dark": "orange"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "nmsLevel": [
+    {
+      "id": 1,
+      "description": "BASE LEVEL"
+    },
+    {
+      "id": 2,
+      "description": "FIRST LEVEL"
+    },
+    {
+      "id": 3,
+      "description": "SECOND LEVEL"
+    }
+  ]
+}

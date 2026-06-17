@@ -1,0 +1,32 @@
+{
+  "processStatus": [
+    {
+      "id": -1,
+      "color": "#808080",
+      "description": "UNKNOWN",
+      "background_color": "#808080",
+      "background_color_dark": "#808080"
+    },
+    {
+      "id": 0,
+      "color": "grey",
+      "description": "UNKNOWN",
+      "background_color": "grey",
+      "background_color_dark": "grey"
+    },
+    {
+      "id": 1,
+      "color": "green",
+      "description": "RUNNING",
+      "background_color": "green",
+      "background_color_dark": "green"
+    },
+    {
+      "id": 2,
+      "color": "red",
+      "description": "STOP",
+      "background_color": "red",
+      "background_color_dark": "red"
+    }
+  ]
+}

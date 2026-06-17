@@ -1,0 +1,12 @@
+{
+  "authenticationProtocol": [
+    {
+      "id": 1,
+      "protocol": "MD5"
+    },
+    {
+      "id": 2,
+      "protocol": "SHA"
+    }
+  ]
+}

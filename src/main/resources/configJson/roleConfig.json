@@ -1,0 +1,354 @@
+{
+  "roles": {
+    "admin": {
+      "first_name": "Admin",
+      "last_name" : "Admin",
+      "email" : "admin@mail.com",
+      "password" : "password",
+      "status": 1,
+      "configuration": [
+        {
+          "subMenu": "TOPOLOGY",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "HIERARCHICAL",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DASHBOARD",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "STATIC_DASHBOARD",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DEVICE",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DEVICE_TYPE",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "THRESHOLD",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "PROCESS",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "SNMP",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "MIB",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "PATCH_MONITORING",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "THEME_SETTING",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "GEOMAP",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "ALARM",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "NODE",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DEVICE_LINK_CONNECTIVITY",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "NETWORK_TOPOLOGY",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "AUTO_DISCOVERY",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "CONFIGURATION_BACKUP",
+          "accessRights": "WRITE"
+        }
+      ],
+      "help": [
+        {
+          "subMenu": "ABOUT",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "MANUAL",
+          "accessRights": "WRITE"
+        }
+      ],
+      "main": [
+        {
+          "subMenu": "HOME",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "TOPOLOGY",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DASHBOARD_STATIC",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "LINE",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DEVICE_DASHBOARD",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "ALARM",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "SYSLOG",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DETAILED_TOPOLOGY",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "CHANGELOG",
+          "accessRights": "WRITE"
+        }
+      ],
+      "report": [
+        {
+          "subMenu": "ALARM",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "PROCESS",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "LOGIN",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DEVICE",
+          "accessRights": "WRITE"
+        }
+      ],
+      "user_management": [
+        {
+          "subMenu": "CONFIGURATION",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "USER_PROFILE",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "SYSROLE_MENU",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "CHANGE_PASSWORD",
+          "accessRights": "WRITE"
+        }
+      ]
+    },
+    "super_admin": {
+      "first_name": "SuperAdmin",
+      "last_name" : "SuperAdmin",
+      "email" : "superadmin@mail.com",
+      "password" : "password",
+      "status": 1,
+      "configuration": [
+        {
+          "subMenu": "TOPOLOGY",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "HIERARCHICAL",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DASHBOARD",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "STATIC_DASHBOARD",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DEVICE",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DEVICE_TYPE",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "THRESHOLD",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "PROCESS",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "SNMP",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "MIB",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "PATCH_MONITORING",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "THEME_SETTING",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "GEOMAP",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "ALARM",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "NODE",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DEVICE_LINK_CONNECTIVITY",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "NETWORK_TOPOLOGY",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "AUTO_DISCOVERY",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "CONFIGURATION_BACKUP",
+          "accessRights": "WRITE"
+        }
+      ],
+      "help": [
+        {
+          "subMenu": "ABOUT",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "MANUAL",
+          "accessRights": "WRITE"
+        }
+      ],
+      "main": [
+        {
+          "subMenu": "HOME",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "TOPOLOGY",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DASHBOARD_STATIC",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "LINE",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DEVICE_DASHBOARD",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "ALARM",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "SYSLOG",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DETAILED_TOPOLOGY",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "CHANGELOG",
+          "accessRights": "WRITE"
+        }
+      ],
+      "report": [
+        {
+          "subMenu": "ALARM",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "PROCESS",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "LOGIN",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "DEVICE",
+          "accessRights": "WRITE"
+        }
+      ],
+      "user_management": [
+        {
+          "subMenu": "CONFIGURATION",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "USER_PROFILE",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "SYSROLE_MENU",
+          "accessRights": "WRITE"
+        },
+        {
+          "subMenu": "CHANGE_PASSWORD",
+          "accessRights": "WRITE"
+        }
+      ]
+    },
+    "manager": {
+      "first_name": "Manager",
+      "last_name" : "Manager",
+      "email" : "manager@mail.com",
+      "password" : "password",
+      "status": 0,
+      "configuration": [],
+      "help": [],
+      "main": [],
+      "report": [],
+      "user_management": []
+    }
+  }
+}

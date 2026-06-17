@@ -1,0 +1,39 @@
+{
+  "severity": [
+    {
+      "id": -1,
+      "color": "#000000",
+      "description": "UNKNOWN",
+      "background_color": "#808080",
+      "background_color_dark": "#808080"
+    },
+    {
+      "id": 1,
+      "color": "red",
+      "description": "MAJOR",
+      "background_color": "#f3cbcb",
+      "background_color_dark": "#f3cbcb"
+    },
+    {
+      "id": 2,
+      "color": "yellow",
+      "description": "MINOR",
+      "background_color": "yellow",
+      "background_color_dark": "yellow"
+    },
+    {
+      "id": 3,
+      "color": "orange",
+      "description": "CRITICAL",
+      "background_color": "#fae6d3",
+      "background_color_dark": "#fae6d3"
+    },
+    {
+      "id": 4,
+      "color": "blue",
+      "description": "INFORMATIVE",
+      "background_color": "#bef5be",
+      "background_color_dark": "#bef5be"
+    }
+  ]
+}

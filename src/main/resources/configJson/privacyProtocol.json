@@ -1,0 +1,20 @@
+{
+  "privacyProtocol": [
+    {
+      "id": 1,
+      "protocol": "AES"
+    },
+    {
+      "id": 2,
+      "protocol": "AES192"
+    },
+    {
+      "id": 1,
+      "protocol": "AES256"
+    },
+    {
+      "id": 2,
+      "protocol": "DES"
+    }
+  ]
+}

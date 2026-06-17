@@ -1,0 +1,19 @@
+{
+  "linkStatus": [
+    {
+      "id": -1,
+      "color": "#808080",
+      "description": "UNKNOWN"
+    },
+    {
+      "id": 0,
+      "color": "#EE5245",
+      "description": "DOWN"
+    },
+    {
+      "id": 1,
+      "color": "green",
+      "description": "UP"
+    }
+  ]
+}

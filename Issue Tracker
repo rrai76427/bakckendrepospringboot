@@ -1,0 +1,20 @@
+Date:31/05/2024
+Issue No:101
+One Row Automatica insertion on every New User Addition in Table nms_sysrole_system_configuration
+
+Issue No:100
+getUserRole API should fetch data from nms_sysrole_menu_configuration and not hardcoded
+(ONLY ROLE COLUMN)
+
+
+THERE MAY BE Chances That map must not be checked with contains key
+EX:
+public void initializeDeviceType() {
+
+        List<NmsNeTypes> nmsNeTypesList = typeRepo.findAll();
+        for (NmsNeTypes nmsNeTypes : nmsNeTypesList) {
+            if (!Global.neType_NmsNeType_map.containsKey(nmsNeTypes.getNeType().toString())) {
+                Global.neType_NmsNeType_map.put(nmsNeTypes.getNeType().toString(), nmsNeTypes);
+            }
+        }
+    }

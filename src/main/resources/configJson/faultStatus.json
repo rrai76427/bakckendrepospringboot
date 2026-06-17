@@ -1,0 +1,46 @@
+{
+  "faultStatus": [
+    {
+      "id": -1,
+      "color": "#000000",
+      "description": "UNKNOWN",
+      "background_color": "#808080",
+      "background_color_dark": "#808080"
+    },
+    {
+      "id": 1,
+      "color": "blue",
+      "description": "OPEN",
+      "background_color": "blue",
+      "background_color_dark": "blue"
+    },
+    {
+      "id": 2,
+      "color": "pink",
+      "description": "AUTO ESCALATION",
+      "background_color": "pink",
+      "background_color_dark": "pink"
+    },
+    {
+      "id": 3,
+      "color": "magenta",
+      "description": "MANUAL ESCALATION",
+      "background_color": "magenta",
+      "background_color_dark": "magenta"
+    },
+    {
+      "id": 4,
+      "color": "orange",
+      "description": "AUTO CLOSE",
+      "background_color": "orange",
+      "background_color_dark": "orange"
+    },
+    {
+      "id": 5,
+      "color": "red",
+      "description": "MANUAL CLOSE",
+      "background_color": "red",
+      "background_color_dark": "red"
+    }
+  ]
+}

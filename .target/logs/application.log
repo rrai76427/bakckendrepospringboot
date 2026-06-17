@@ -1,0 +1,577 @@
+2024-09-30 16:15:29 - HV000001: Hibernate Validator 8.0.1.Final
+2024-09-30 16:15:29 - Starting EmsApplication using Java 21.0.1 with PID 19008 (E:\CBTC\CBTC_EMSBackend\target\classes started by Lenovo in E:\CBTC\CBTC_EMSBackend)
+2024-09-30 16:15:29 - No active profile set, falling back to 1 default profile: "default"
+2024-09-30 16:15:30 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-09-30 16:15:31 - Finished Spring Data repository scanning in 322 ms. Found 108 JPA repository interfaces.
+2024-09-30 16:15:32 - Tomcat initialized with port(s): 9009 (http)
+2024-09-30 16:15:32 - Initializing ProtocolHandler ["http-nio-0.0.0.0-9009"]
+2024-09-30 16:15:32 - Starting service [Tomcat]
+2024-09-30 16:15:32 - Starting Servlet engine: [Apache Tomcat/10.1.13]
+2024-09-30 16:15:32 - Initializing Spring embedded WebApplicationContext
+2024-09-30 16:15:32 - Root WebApplicationContext: initialization completed in 2535 ms
+2024-09-30 16:15:32 - HikariPool-1 - Starting...
+2024-09-30 16:15:32 - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5fa5c8cf
+2024-09-30 16:15:32 - HikariPool-1 - Start completed.
+2024-09-30 16:15:32 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-09-30 16:15:32 - HHH000412: Hibernate ORM core version 6.2.9.Final
+2024-09-30 16:15:32 - HHH000406: Using bytecode reflection optimizer
+2024-09-30 16:15:32 - HHH000021: Bytecode provider name : bytebuddy
+2024-09-30 16:15:33 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-09-30 16:15:33 - HHH000021: Bytecode provider name : bytebuddy
+2024-09-30 16:15:33 - HHH000038: Composite-id class does not override equals(): com.crl.nms.databases.NmsNeHddPK
+2024-09-30 16:15:33 - HHH000039: Composite-id class does not override hashCode(): com.crl.nms.databases.NmsNeHddPK
+2024-09-30 16:15:33 - HHH000038: Composite-id class does not override equals(): com.crl.nms.databases.NmsNeDeviceStatsPK
+2024-09-30 16:15:33 - HHH000039: Composite-id class does not override hashCode(): com.crl.nms.databases.NmsNeDeviceStatsPK
+2024-09-30 16:15:33 - HHH000038: Composite-id class does not override equals(): com.crl.nms.databases.NmsNeCpuPK
+2024-09-30 16:15:33 - HHH000039: Composite-id class does not override hashCode(): com.crl.nms.databases.NmsNeCpuPK
+2024-09-30 16:15:33 - HHH000038: Composite-id class does not override equals(): com.crl.nms.databases.HDDConfigPK
+2024-09-30 16:15:33 - HHH000039: Composite-id class does not override hashCode(): com.crl.nms.databases.HDDConfigPK
+2024-09-30 16:15:33 - HHH000038: Composite-id class does not override equals(): com.crl.nms.databases.NmsNeRamPK
+2024-09-30 16:15:33 - HHH000039: Composite-id class does not override hashCode(): com.crl.nms.databases.NmsNeRamPK
+2024-09-30 16:15:34 - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-09-30 16:15:35 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-09-30 16:15:35 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2024-09-30 16:15:38 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-09-30 16:15:39 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1ad4e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2f0c2b93, org.springframework.security.web.context.SecurityContextHolderFilter@17b255ff, org.springframework.security.web.header.HeaderWriterFilter@7ce6c004, org.springframework.security.web.authentication.logout.LogoutFilter@72e4f58f, com.crl.nms.config.JwtAuthenticationFilter@50e86638, com.crl.nms.config.JwtAuthenticationFilter@50e86638, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7baa178, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@eb069cb, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1ae597b2, org.springframework.security.web.session.SessionManagementFilter@32122ad3, org.springframework.security.web.access.ExceptionTranslationFilter@1e22ff5f, org.springframework.security.web.access.intercept.AuthorizationFilter@4457ce9]
+2024-09-30 16:15:39 - Starting ProtocolHandler ["http-nio-0.0.0.0-9009"]
+2024-09-30 16:15:39 - Tomcat started on port(s): 9009 (http) with context path ''
+2024-09-30 16:15:39 - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = latest
+	bootstrap.servers = [192.168.111.73:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-systemAndProcessInfo_1727693138451-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = systemAndProcessInfo_1727693138451
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2024-09-30 16:15:39 - Kafka version: 3.4.1
+2024-09-30 16:15:39 - Kafka commitId: 8a516edc2755df89
+2024-09-30 16:15:39 - Kafka startTimeMs: 1727693139526
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Subscribed to topic(s): add_device, delete_device, edit_device, add_process, edit_process, delete_process, submit_link_bulk_snmp_profile, publish_auto_discovery
+2024-09-30 16:15:39 - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = latest
+	bootstrap.servers = [192.168.111.73:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-dbEndPointMapInfo_1727693138438-2
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = dbEndPointMapInfo_1727693138438
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2024-09-30 16:15:39 - Kafka version: 3.4.1
+2024-09-30 16:15:39 - Kafka commitId: 8a516edc2755df89
+2024-09-30 16:15:39 - Kafka startTimeMs: 1727693139540
+2024-09-30 16:15:39 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Subscribed to topic(s): get_db_data_maps
+2024-09-30 16:15:39 - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = latest
+	bootstrap.servers = [192.168.111.73:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-snmpCommand_1727693138450-3
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = snmpCommand_1727693138450
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2024-09-30 16:15:39 - Kafka version: 3.4.1
+2024-09-30 16:15:39 - Kafka commitId: 8a516edc2755df89
+2024-09-30 16:15:39 - Kafka startTimeMs: 1727693139544
+2024-09-30 16:15:39 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Subscribed to topic(s): get_snmp_info, mib_template_linked, mib_de_linked, snmp_de_linked, autodiscovery_completed, mib_edited
+2024-09-30 16:15:39 - Started EmsApplication in 9.991 seconds (process running for 10.337)
+2024-09-30 16:15:39 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Resetting the last seen epoch of partition get_db_data_maps-0 to 0 since the associated topicId changed from null to asc_11fNT_e0zag68LbO5A
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting the last seen epoch of partition delete_device-0 to 0 since the associated topicId changed from null to zrCUJydYRoWVp5Csrp7BLA
+2024-09-30 16:15:39 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting the last seen epoch of partition get_snmp_info-0 to 0 since the associated topicId changed from null to YGxayiwYTm6ISDIK8XIFSw
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting the last seen epoch of partition add_process-0 to 0 since the associated topicId changed from null to 3CcIEMMiTRC4lmtG1w8X-g
+2024-09-30 16:15:39 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting the last seen epoch of partition snmp_de_linked-0 to 0 since the associated topicId changed from null to _IJ0LK48SRa7LYokv2jd0A
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting the last seen epoch of partition publish_auto_discovery-0 to 0 since the associated topicId changed from null to PKZmDguURS2YKUUcLkGp3w
+2024-09-30 16:15:39 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting the last seen epoch of partition autodiscovery_completed-0 to 0 since the associated topicId changed from null to T43StKHoRkmv_4bGmX-Uwg
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting the last seen epoch of partition edit_device-0 to 0 since the associated topicId changed from null to QdkDvxRmQQ2YmKzIiUrVVg
+2024-09-30 16:15:39 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting the last seen epoch of partition mib_de_linked-0 to 0 since the associated topicId changed from null to ITqXJlqLRT6qHPSva1wOPA
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting the last seen epoch of partition add_device-0 to 0 since the associated topicId changed from null to 5oZRANU4QaC8zGvTKswDDQ
+2024-09-30 16:15:39 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting the last seen epoch of partition mib_edited-0 to 0 since the associated topicId changed from null to g8deZyiAQWumfCuxmuneTg
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting the last seen epoch of partition edit_process-0 to 0 since the associated topicId changed from null to Jz8Rx-k5Qhmt9bSRzt5LpA
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting the last seen epoch of partition delete_process-0 to 0 since the associated topicId changed from null to trcoWeWiTEyqihOEumTuJw
+2024-09-30 16:15:39 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting the last seen epoch of partition mib_template_linked-0 to 0 since the associated topicId changed from null to LUbEMNPiRC2O6UVuPHsBog
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting the last seen epoch of partition submit_link_bulk_snmp_profile-0 to 0 since the associated topicId changed from null to N34UaQAiQtGuUQi4rVOKCg
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Cluster ID: gBRxMRGsR8Cx-CIqsYcNXw
+2024-09-30 16:15:39 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Cluster ID: gBRxMRGsR8Cx-CIqsYcNXw
+2024-09-30 16:15:39 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Cluster ID: gBRxMRGsR8Cx-CIqsYcNXw
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Discovered group coordinator 192.168.111.73:9092 (id: 2147483646 rack: null)
+2024-09-30 16:15:39 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Discovered group coordinator 192.168.111.73:9092 (id: 2147483646 rack: null)
+2024-09-30 16:15:39 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Discovered group coordinator 192.168.111.73:9092 (id: 2147483646 rack: null)
+2024-09-30 16:15:39 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] (Re-)joining group
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] (Re-)joining group
+2024-09-30 16:15:39 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] (Re-)joining group
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Request joining group due to: need to re-join with the given member-id: consumer-systemAndProcessInfo_1727693138451-1-d3d6bfe2-3a7a-474d-8d6b-64c4ae75373b
+2024-09-30 16:15:39 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Request joining group due to: need to re-join with the given member-id: consumer-snmpCommand_1727693138450-3-21433308-7eb9-401d-b4e7-e507c74504cb
+2024-09-30 16:15:39 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Request joining group due to: need to re-join with the given member-id: consumer-dbEndPointMapInfo_1727693138438-2-934f19a9-1e43-4e84-b028-cb07897ee2d8
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Request joining group due to: rebalance failed due to 'The group member needs to have a valid member id before actually entering a consumer group.' (MemberIdRequiredException)
+2024-09-30 16:15:39 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Request joining group due to: rebalance failed due to 'The group member needs to have a valid member id before actually entering a consumer group.' (MemberIdRequiredException)
+2024-09-30 16:15:39 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Request joining group due to: rebalance failed due to 'The group member needs to have a valid member id before actually entering a consumer group.' (MemberIdRequiredException)
+2024-09-30 16:15:39 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] (Re-)joining group
+2024-09-30 16:15:39 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] (Re-)joining group
+2024-09-30 16:15:39 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] (Re-)joining group
+2024-09-30 16:15:41 - ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [192.168.111.73:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = producer-1
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2024-09-30 16:15:41 - [Producer clientId=producer-1] Instantiated an idempotent producer.
+2024-09-30 16:15:41 - Kafka version: 3.4.1
+2024-09-30 16:15:41 - Kafka commitId: 8a516edc2755df89
+2024-09-30 16:15:41 - Kafka startTimeMs: 1727693141043
+2024-09-30 16:15:41 - [Producer clientId=producer-1] Resetting the last seen epoch of partition set_db_data_maps-0 to 0 since the associated topicId changed from null to C6Kl1ROsSsK6bnZ1XA1bYg
+2024-09-30 16:15:41 - [Producer clientId=producer-1] Cluster ID: gBRxMRGsR8Cx-CIqsYcNXw
+2024-09-30 16:15:41 - [Producer clientId=producer-1] ProducerId set to 5 with epoch 0
+2024-09-30 16:15:41 - [Producer clientId=producer-1] Resetting the last seen epoch of partition switch_info-0 to 0 since the associated topicId changed from null to SuO7EIppTx2_osU0M60v_w
+2024-09-30 16:15:42 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Successfully joined group with generation Generation{generationId=1, memberId='consumer-dbEndPointMapInfo_1727693138438-2-934f19a9-1e43-4e84-b028-cb07897ee2d8', protocol='range'}
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Successfully joined group with generation Generation{generationId=1, memberId='consumer-snmpCommand_1727693138450-3-21433308-7eb9-401d-b4e7-e507c74504cb', protocol='range'}
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Successfully joined group with generation Generation{generationId=1, memberId='consumer-systemAndProcessInfo_1727693138451-1-d3d6bfe2-3a7a-474d-8d6b-64c4ae75373b', protocol='range'}
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Finished assignment for group at generation 1: {consumer-snmpCommand_1727693138450-3-21433308-7eb9-401d-b4e7-e507c74504cb=Assignment(partitions=[mib_template_linked-0, mib_de_linked-0, mib_edited-0, get_snmp_info-0, autodiscovery_completed-0, snmp_de_linked-0])}
+2024-09-30 16:15:42 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Finished assignment for group at generation 1: {consumer-dbEndPointMapInfo_1727693138438-2-934f19a9-1e43-4e84-b028-cb07897ee2d8=Assignment(partitions=[get_db_data_maps-0])}
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Finished assignment for group at generation 1: {consumer-systemAndProcessInfo_1727693138451-1-d3d6bfe2-3a7a-474d-8d6b-64c4ae75373b=Assignment(partitions=[edit_process-0, add_process-0, edit_device-0, delete_device-0, submit_link_bulk_snmp_profile-0, add_device-0, publish_auto_discovery-0, delete_process-0])}
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Successfully synced group in generation Generation{generationId=1, memberId='consumer-snmpCommand_1727693138450-3-21433308-7eb9-401d-b4e7-e507c74504cb', protocol='range'}
+2024-09-30 16:15:42 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Successfully synced group in generation Generation{generationId=1, memberId='consumer-dbEndPointMapInfo_1727693138438-2-934f19a9-1e43-4e84-b028-cb07897ee2d8', protocol='range'}
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Successfully synced group in generation Generation{generationId=1, memberId='consumer-systemAndProcessInfo_1727693138451-1-d3d6bfe2-3a7a-474d-8d6b-64c4ae75373b', protocol='range'}
+2024-09-30 16:15:42 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Notifying assignor about the new Assignment(partitions=[get_db_data_maps-0])
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Notifying assignor about the new Assignment(partitions=[mib_template_linked-0, mib_de_linked-0, mib_edited-0, get_snmp_info-0, autodiscovery_completed-0, snmp_de_linked-0])
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Notifying assignor about the new Assignment(partitions=[edit_process-0, add_process-0, edit_device-0, delete_device-0, submit_link_bulk_snmp_profile-0, add_device-0, publish_auto_discovery-0, delete_process-0])
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Adding newly assigned partitions: autodiscovery_completed-0, get_snmp_info-0, mib_de_linked-0, mib_edited-0, mib_template_linked-0, snmp_de_linked-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Adding newly assigned partitions: add_device-0, add_process-0, delete_device-0, delete_process-0, edit_device-0, edit_process-0, publish_auto_discovery-0, submit_link_bulk_snmp_profile-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Adding newly assigned partitions: get_db_data_maps-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition edit_process-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Found no committed offset for partition mib_template_linked-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition add_process-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition edit_device-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Found no committed offset for partition mib_de_linked-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition delete_device-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Found no committed offset for partition mib_edited-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition submit_link_bulk_snmp_profile-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Found no committed offset for partition get_db_data_maps-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Found no committed offset for partition get_snmp_info-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition delete_process-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Found no committed offset for partition autodiscovery_completed-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition add_device-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition publish_auto_discovery-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Found no committed offset for partition snmp_de_linked-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Found no committed offset for partition get_db_data_maps-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition edit_process-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Found no committed offset for partition mib_template_linked-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition add_process-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Found no committed offset for partition mib_de_linked-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Found no committed offset for partition mib_edited-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Found no committed offset for partition get_snmp_info-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Found no committed offset for partition autodiscovery_completed-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Found no committed offset for partition snmp_de_linked-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition edit_device-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition delete_device-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition submit_link_bulk_snmp_profile-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition delete_process-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition add_device-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Found no committed offset for partition publish_auto_discovery-0
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting offset for partition mib_template_linked-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting offset for partition edit_process-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Resetting offset for partition get_db_data_maps-0 to position FetchPosition{offset=2, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting offset for partition mib_de_linked-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting offset for partition mib_edited-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting offset for partition get_snmp_info-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting offset for partition autodiscovery_completed-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting offset for partition snmp_de_linked-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting offset for partition add_process-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting offset for partition edit_device-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting offset for partition delete_device-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting offset for partition submit_link_bulk_snmp_profile-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting offset for partition delete_process-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting offset for partition add_device-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting offset for partition publish_auto_discovery-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.111.73:9092 (id: 1 rack: null)], epoch=0}}.
+2024-09-30 16:15:42 - dbEndPointMapInfo_1727693138438: partitions assigned: [get_db_data_maps-0]
+2024-09-30 16:15:42 - systemAndProcessInfo_1727693138451: partitions assigned: [add_device-0, add_process-0, delete_device-0, delete_process-0, edit_device-0, edit_process-0, publish_auto_discovery-0, submit_link_bulk_snmp_profile-0]
+2024-09-30 16:15:42 - snmpCommand_1727693138450: partitions assigned: [autodiscovery_completed-0, get_snmp_info-0, mib_de_linked-0, mib_edited-0, mib_template_linked-0, snmp_de_linked-0]
+2024-09-30 16:24:40 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Node -1 disconnected.
+2024-09-30 16:24:40 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Node -1 disconnected.
+2024-09-30 16:24:40 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Node -1 disconnected.
+2024-09-30 16:24:41 - [Producer clientId=producer-1] Node -1 disconnected.
+2024-09-30 17:04:12 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Revoke previously assigned partitions add_device-0, add_process-0, delete_device-0, delete_process-0, edit_device-0, edit_process-0, publish_auto_discovery-0, submit_link_bulk_snmp_profile-0
+2024-09-30 17:04:12 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Revoke previously assigned partitions autodiscovery_completed-0, get_snmp_info-0, mib_de_linked-0, mib_edited-0, mib_template_linked-0, snmp_de_linked-0
+2024-09-30 17:04:12 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Revoke previously assigned partitions get_db_data_maps-0
+2024-09-30 17:04:12 - snmpCommand_1727693138450: partitions revoked: [autodiscovery_completed-0, get_snmp_info-0, mib_de_linked-0, mib_edited-0, mib_template_linked-0, snmp_de_linked-0]
+2024-09-30 17:04:12 - systemAndProcessInfo_1727693138451: partitions revoked: [add_device-0, add_process-0, delete_device-0, delete_process-0, edit_device-0, edit_process-0, publish_auto_discovery-0, submit_link_bulk_snmp_profile-0]
+2024-09-30 17:04:12 - dbEndPointMapInfo_1727693138438: partitions revoked: [get_db_data_maps-0]
+2024-09-30 17:04:12 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Member consumer-snmpCommand_1727693138450-3-21433308-7eb9-401d-b4e7-e507c74504cb sending LeaveGroup request to coordinator 192.168.111.73:9092 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2024-09-30 17:04:12 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Member consumer-dbEndPointMapInfo_1727693138438-2-934f19a9-1e43-4e84-b028-cb07897ee2d8 sending LeaveGroup request to coordinator 192.168.111.73:9092 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2024-09-30 17:04:12 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Member consumer-systemAndProcessInfo_1727693138451-1-d3d6bfe2-3a7a-474d-8d6b-64c4ae75373b sending LeaveGroup request to coordinator 192.168.111.73:9092 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2024-09-30 17:04:12 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting generation and member id due to: consumer pro-actively leaving the group
+2024-09-30 17:04:12 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting generation and member id due to: consumer pro-actively leaving the group
+2024-09-30 17:04:12 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Resetting generation and member id due to: consumer pro-actively leaving the group
+2024-09-30 17:04:12 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Request joining group due to: consumer pro-actively leaving the group
+2024-09-30 17:04:12 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Request joining group due to: consumer pro-actively leaving the group
+2024-09-30 17:04:12 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Request joining group due to: consumer pro-actively leaving the group
+2024-09-30 17:04:12 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Unsubscribed all topics or patterns and assigned partitions
+2024-09-30 17:04:12 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Unsubscribed all topics or patterns and assigned partitions
+2024-09-30 17:04:12 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Unsubscribed all topics or patterns and assigned partitions
+2024-09-30 17:04:12 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Resetting generation and member id due to: consumer pro-actively leaving the group
+2024-09-30 17:04:12 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Resetting generation and member id due to: consumer pro-actively leaving the group
+2024-09-30 17:04:12 - [Consumer clientId=consumer-snmpCommand_1727693138450-3, groupId=snmpCommand_1727693138450] Request joining group due to: consumer pro-actively leaving the group
+2024-09-30 17:04:12 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Resetting generation and member id due to: consumer pro-actively leaving the group
+2024-09-30 17:04:12 - [Consumer clientId=consumer-systemAndProcessInfo_1727693138451-1, groupId=systemAndProcessInfo_1727693138451] Request joining group due to: consumer pro-actively leaving the group
+2024-09-30 17:04:12 - [Consumer clientId=consumer-dbEndPointMapInfo_1727693138438-2, groupId=dbEndPointMapInfo_1727693138438] Request joining group due to: consumer pro-actively leaving the group
+2024-09-30 17:04:12 - Metrics scheduler closed
+2024-09-30 17:04:12 - Metrics scheduler closed
+2024-09-30 17:04:12 - Metrics scheduler closed
+2024-09-30 17:04:12 - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2024-09-30 17:04:12 - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2024-09-30 17:04:12 - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2024-09-30 17:04:12 - Metrics reporters closed
+2024-09-30 17:04:12 - Metrics reporters closed
+2024-09-30 17:04:12 - Metrics reporters closed
+2024-09-30 17:04:12 - App info kafka.consumer for consumer-snmpCommand_1727693138450-3 unregistered
+2024-09-30 17:04:12 - App info kafka.consumer for consumer-dbEndPointMapInfo_1727693138438-2 unregistered
+2024-09-30 17:04:12 - dbEndPointMapInfo_1727693138438: Consumer stopped
+2024-09-30 17:04:12 - snmpCommand_1727693138450: Consumer stopped
+2024-09-30 17:04:12 - App info kafka.consumer for consumer-systemAndProcessInfo_1727693138451-1 unregistered
+2024-09-30 17:04:12 - systemAndProcessInfo_1727693138451: Consumer stopped
+2024-09-30 17:04:12 - [Producer clientId=producer-1] Closing the Kafka producer with timeoutMillis = 30000 ms.
+2024-09-30 17:04:12 - Metrics scheduler closed
+2024-09-30 17:04:12 - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2024-09-30 17:04:12 - Metrics reporters closed
+2024-09-30 17:04:12 - App info kafka.producer for producer-1 unregistered
+2024-09-30 17:04:12 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-09-30 17:04:12 - HikariPool-1 - Shutdown initiated...
+2024-09-30 17:04:12 - HikariPool-1 - Shutdown completed.
